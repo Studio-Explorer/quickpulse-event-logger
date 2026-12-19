@@ -22,12 +22,3 @@ A serverless event logger built on AWS using **SQS -> Lambda -> DynamoDB** in `e
   "source": "college-lab",
   "message": "first live quickpulse event"
 }
-4. Click **Commit changes...** -> **Commit changes**.
-
----
-
-### Step 4: Quick Check
-* You should now see both `lambda_function.py` and `README.md` on your repository page.
-* Never upload `.env` files, AWS access keys, or screenshots showing sensitive account credentials.
-
-Let me know once you've created the repository or if you get stuck on any step!
